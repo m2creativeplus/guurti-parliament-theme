@@ -192,7 +192,7 @@ export default function DigitalTransformationPage() {
                           </td>
                           {timelineQuarters.map((quarter) => (
                             <td key={quarter} className="text-center p-3">
-                              {row.quarters[quarter] ? (
+                              {(row.quarters as Record<string, boolean>)[quarter] ? (
                                 <div className="h-8 bg-gradient-to-r from-success via-primary to-accent rounded flex items-center justify-center">
                                   <CheckCircle2 className="h-4 w-4 text-white" />
                                 </div>

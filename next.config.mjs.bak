@@ -1,0 +1,19 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  typescript: {
+    ignoreBuildErrors: true,
+  },
+  images: {
+    unoptimized: true,
+  },
+ 
+}
+
+
+
+
+// --- M2 SELF-HOSTING INJECTION ---
+if (typeof nextConfig !== 'undefined') { nextConfig.output = 'standalone'; }
+// ---------------------------------
+
+export default nextConfig
